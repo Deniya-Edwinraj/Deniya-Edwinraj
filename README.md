@@ -85,8 +85,8 @@ Represented my startup idea, eco-friendly paper-made event decorations and ornam
 ## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2358a6ff" height="32" align="center" alt=""/> GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Deniya-Edwinraj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deniya-Edwinraj&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Deniya-Edwinraj&theme=tokyonight" alt="GitHub stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Deniya-Edwinraj&theme=tokyonight" alt="Top languages"/>
 </p>
 
 <p align="center">
