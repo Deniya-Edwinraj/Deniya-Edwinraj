@@ -15,13 +15,13 @@
   <a href="https://drive.google.com/file/d/1vhYj_YwD0y5e0ea4Zedmvl3o41X96OgA/view?usp=sharing"><img src="https://img.shields.io/badge/Download_CV-e8104a?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download CV"/></a>
 </p>
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23f4563a" height="28" align="center" alt=""/> About
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23f4563a&height=24" height="24" alt=""/> About
 
 - Full Stack Developer building responsive, scalable web applications
 - Studying for a **BIT** at the University of Colombo School of Computing
 - Frontend with **React**, **Next.js** and **Tailwind CSS**; backend with **Node.js**, **Express**, **MongoDB** and **MySQL**
 
-## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23f4563a" height="28" align="center" alt=""/> Skills
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23f4563a&height=24" height="24" alt=""/> Skills
 
 **Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,js,html,css,bootstrap,materialui&theme=dark" alt="Frontend skills"/>
@@ -32,7 +32,7 @@
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,bitbucket,vercel,aws,figma&theme=dark" alt="Tools"/>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23f4563a" height="28" align="center" alt=""/> Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23f4563a&height=24" height="24" alt=""/> Projects
 
 <table>
   <tr>
@@ -65,7 +65,7 @@
   </tr>
 </table>
 
-## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23f4563a" height="28" align="center" alt=""/> GitHub Stats
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23f4563a&height=24" height="24" alt=""/> GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Deniya-Edwinraj&theme=tokyonight" alt="GitHub stats"/>
