@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Deniya Edwinraj 👋</h1>
+<h1 align="center">Hi, I'm Deniya Edwinraj <img src="https://api.iconify.design/lucide/hand.svg?color=%2358a6ff" height="36" align="center" alt=""/></h1>
 <h3 align="center">Full Stack Developer from Jaffna, Sri Lanka</h3>
 
 <p align="center">
@@ -11,18 +11,18 @@
 
 ---
 
-## 🙋‍♀️ About Me
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2358a6ff" height="26" align="center" alt=""/> About Me
 
 I'm a Full Stack Developer based in Sri Lanka who likes building clean, efficient and scalable web applications. I work on both the frontend and the backend: user-friendly interfaces on one side, solid server-side systems on the other. I enjoy a challenge and keep exploring new technologies to deliver modern, useful solutions.
 
-- 🎓 Studying for a **Bachelor of Information Technology** at the University of Colombo School of Computing (UCSC)
-- 🌱 Interested in the MERN stack, Next.js, Laravel and Data Science
-- ✍️ I write on [Medium](https://medium.com/@deniyaedwinraj)
-- 📫 Reach me at **deniyaedwinraj@gmail.com**
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358a6ff" height="18" align="center" alt=""/> &nbsp;Studying for a **Bachelor of Information Technology** at the University of Colombo School of Computing (UCSC)
+- <img src="https://api.iconify.design/lucide/sprout.svg?color=%2358a6ff" height="18" align="center" alt=""/> &nbsp;Interested in the MERN stack, Next.js, Laravel and Data Science
+- <img src="https://api.iconify.design/lucide/pen-line.svg?color=%2358a6ff" height="18" align="center" alt=""/> &nbsp;I write on [Medium](https://medium.com/@deniyaedwinraj)
+- <img src="https://api.iconify.design/lucide/mail.svg?color=%2358a6ff" height="18" align="center" alt=""/> &nbsp;Reach me at **deniyaedwinraj@gmail.com**
 
 ---
 
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2358a6ff" height="26" align="center" alt=""/> Tech Stack
 
 **Languages, Frameworks & Databases**
 
@@ -46,7 +46,7 @@ I'm a Full Stack Developer based in Sri Lanka who likes building clean, efficien
 
 ---
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" height="26" align="center" alt=""/> Featured Projects
 
 | Project | Description | Tech | Links |
 |---|---|---|---|
@@ -57,7 +57,7 @@ I'm a Full Stack Developer based in Sri Lanka who likes building clean, efficien
 
 ---
 
-## 💼 Experience
+## <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358a6ff" height="26" align="center" alt=""/> Experience
 
 **Frontend Web Developer** · ADADA Digital Pvt Ltd · *Nov 2024 – Present*
 Building and optimising responsive web interfaces with modern frameworks, with a focus on performance, accessibility and user experience.
@@ -67,7 +67,7 @@ Helped deliver coding bootcamps and mentored students on web development fundame
 
 ---
 
-## 🎓 Education
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358a6ff" height="26" align="center" alt=""/> Education
 
 - **Bachelor of Information Technology (BIT)**, University of Colombo School of Computing · *2024 – 2027*
 - **Full-stack Web Development** (Uki Accelerator Programme, six-month certificate), Uki Technology School · *Aug 2023 – Mar 2024*
@@ -75,14 +75,14 @@ Helped deliver coding bootcamps and mentored students on web development fundame
 
 ---
 
-## 🏆 Achievements
+## <img src="https://api.iconify.design/lucide/trophy.svg?color=%2358a6ff" height="26" align="center" alt=""/> Achievements
 
 **Yaal Geeks Challenge 2023, YGC Innovation Festival (Finalist)**
 Represented my startup idea, eco-friendly paper-made event decorations and ornaments, through the Startup Essential Accelerator Program run by Yaal IT Hub, and presented in the final round among 20 teams.
 
 ---
 
-## 📊 GitHub Stats
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2358a6ff" height="26" align="center" alt=""/> GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Deniya-Edwinraj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
@@ -95,4 +95,4 @@ Represented my startup idea, eco-friendly paper-made event decorations and ornam
 
 ---
 
-<p align="center">💡 <i>Turning ideas into reality through code.</i></p>
+<p align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%2358a6ff" height="18" align="center" alt=""/> <i>Turning ideas into reality through code.</i></p>
