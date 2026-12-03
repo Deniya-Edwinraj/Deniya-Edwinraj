@@ -37,14 +37,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://urban-gov.vercel.app/"><img src="./assets/projects/urbangov.png" alt="UrbanGov screenshot"/></a>
       <h3>UrbanGov</h3>
       <p>City government portal for public services, news and issue reporting.</p>
       <p><sub>React · React Router · Bootstrap</sub></p>
       <a href="https://urban-gov.vercel.app/"><img src="https://img.shields.io/badge/Live-2CB67D?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nextwave-travel.vercel.app/"><img src="./assets/projects/nextwave-travel.png" alt="NextWave Travel screenshot"/></a>
       <h3>NextWave Travel</h3>
       <p>Travel agency site with curated tour packages across Sri Lanka and beyond.</p>
       <p><sub>React · Tailwind CSS · Framer Motion</sub></p>
@@ -53,14 +51,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://verdelle-store.vercel.app/"><img src="./assets/projects/verdelle.png" alt="Verdelle screenshot"/></a>
       <h3>Verdelle</h3>
       <p>Indoor plant store with a plant finder quiz, comparison and care guides.</p>
       <p><sub>React · Tailwind CSS · Lucide</sub></p>
       <a href="https://verdelle-store.vercel.app/"><img src="https://img.shields.io/badge/Live-2CB67D?style=flat-square&logo=vercel&logoColor=white" alt="Live"/></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://lunora-shop.vercel.app/"><img src="./assets/projects/lunora.png" alt="Lunora Skincare screenshot"/></a>
       <h3>Lunora Skincare</h3>
       <p>Skincare shop with routines, a skin quiz, wishlist and checkout.</p>
       <p><sub>React · Tailwind CSS · Lucide</sub></p>
